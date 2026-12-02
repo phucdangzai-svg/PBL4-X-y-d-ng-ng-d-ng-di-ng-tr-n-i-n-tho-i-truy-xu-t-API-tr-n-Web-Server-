@@ -7,6 +7,7 @@ import Customers from "./pages/Customers";
 import Bookings from "./pages/Bookings";
 import RoomTypes from "./pages/RoomTypes";
 import ChannelManager from "./pages/ChannelManager";
+import Profile from "./pages/Profile";
 
 import AdminLayout from "./layouts/AdminLayout";
 import ProtectedRoute from "./components/ProtectedRoute";
@@ -25,6 +26,7 @@ function App() {
             <Route path="/customers" element={<Customers />} />
             <Route path="/bookings" element={<Bookings />} />
             <Route path="/room-types" element={<RoomTypes />} />
+            <Route path="/profile" element={<Profile />} />
             <Route path="/dashboard" element={<Dashboard />} />
             <Route path="/channel-manager" element={<ChannelManager />} />
           </Route>
